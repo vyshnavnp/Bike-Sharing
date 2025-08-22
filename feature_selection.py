@@ -1,5 +1,5 @@
 import pandas as pd
-new_df = pd.read_csv("new_df.csv")
+
 
 from statsmodels.stats.outliers_influence import variance_inflation_factor
 from sklearn.feature_selection import RFE
@@ -20,3 +20,4 @@ def run_RFE(new_X,new_y):
     rfe.fit(new_X, new_y)
     rfe_cols = new_X.columns[rfe.support_]
     return rfe_cols
+
